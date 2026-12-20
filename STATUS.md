@@ -2,9 +2,9 @@
 
 |URL|Code|ms|
 |-|-|-|
-|https://github.com/morgana-boop|200|561|
-|https://github.com/morgana-boop/mini-soc-lab|200|638|
-|https://github.com/morgana-boop/c-exercises|200|733|
-|https://github.com/morgana-boop/Trilha|200|655|
+|https://github.com/morgana-boop|200|358|
+|https://github.com/morgana-boop/mini-soc-lab|200|470|
+|https://github.com/morgana-boop/c-exercises|200|440|
+|https://github.com/morgana-boop/Trilha|200|713|
 
-Updated: 2026-12-19 11:48 UTC
+Updated: 2026-12-20 11:54 UTC
